@@ -1,0 +1,16 @@
+# Explicitly treat native Altium files and PDFs as binary
+*.PcbDoc binary
+*.SchDoc binary
+*.pdf binary
+*.png binary
+# Gerber text and drill files remain text for inspection
+*.GTL text
+*.GBL text
+*.GTO text
+*.GBO text
+*.GTS text
+*.GBS text
+*.GKO text
+*.TXT text
+*.drc text
+*.csv text

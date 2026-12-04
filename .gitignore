@@ -1,0 +1,15 @@
+# Altium working / backup files (provided fabrication exports are committed)
+History/
+__Previews/
+*.PcbDocPreview
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc~
+*.SchDoc~
+*.bak
+*.log
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

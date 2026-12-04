@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [AMSC_Project.PrjPcb]
+   Generated File[PCB_proj.TXT]
+   Generated File[PCB_proj.LDP]
+   Generated File[PCB_proj.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 14:42:15 On 24-10-2026
